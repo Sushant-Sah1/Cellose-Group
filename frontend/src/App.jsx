@@ -11,6 +11,7 @@ import People from "../pages/People";
 import Home from "../pages/Home";
 import COVID from "../pages/COVID";
 import AdditionalPage from "../pages/Additional";
+import Additional from "../pages/Additional";
 
 function App() {
   return (
@@ -25,7 +26,7 @@ function App() {
         <Route path="/Teaching" element={<Teaching />} />
         <Route path="/Opportunity" element={<Opportunity />} />
         <Route path="/COVID" element={<COVID />} />
-        <Route path="/Additional-Page" element={<AdditionalPage />}/>
+        <Route path="/Additional" element={<Additional />} />
       </Routes>
     </>
   );
